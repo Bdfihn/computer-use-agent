@@ -13,8 +13,6 @@
 - ALWAYS ask before pushing. NEVER push without confirming with the user first.
 
 ## Rules
-- Use Context7 to verify latest stable library versions before adding to package.json.
-- When working with libraries, frameworks, and APIs, use Context7 to fetch up-to-date documentation.
 - Write tests that verify real observable behavior — inputs in, outputs out. Avoid tests that just assert mocks were called in the right order. All tests must pass before committing.
 - The tests should not just check input/output. The tests should actually read into and make accessible the internal logic, which is what's actually important to audit. 
 - When creating or modifying ignore files, audit the actual file tree, don't guess.
